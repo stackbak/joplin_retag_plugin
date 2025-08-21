@@ -1,0 +1,16 @@
+{
+	"manifest_version": 1,
+	"id": "com.example.JoplinRetagPlugin",
+	"app_min_version": "3.3",
+	"version": "1.0.0",
+	"name": "joplin_retag_plugin",
+	"description": "Parses tags from notes and merges duplicates",
+	"author": "",
+	"homepage_url": "",
+	"repository_url": "",
+	"keywords": [],
+	"categories": [],
+	"screenshots": [],
+	"icons": {},
+	"promo_tile": {}
+}
